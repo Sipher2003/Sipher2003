@@ -82,17 +82,31 @@
 
 ### Certifications
 
-<p align="left">
-  <a href="https://www.credly.com/badges/62ff63c4-17d0-4176-bf73-2a9c74a98424/public_url">
-    <img src="https://images.credly.com/size/340x340/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="100" alt="AWS Certified Cloud Practitioner" />
-  </a>
-  <a href="https://www.credly.com/badges/91f39eb8-2b82-4072-9f3e-38debc6bcc59/public_url">
-    <img src="https://images.credly.com/size/340x340/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" width="100" alt="AWS Certified AI Practitioner" />
-  </a>
-  <a href="https://www.credly.com/badges/19561516-9309-4fd0-8168-0f5e17706c9e/public_url">
-    <img src="https://images.credly.com/size/340x340/images/727c2754-d727-4e27-a1aa-3de2425ce239/blob" width="100" alt="AWS Academy Machine Learning Foundations" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td align="center" width="120">
+      <a href="https://www.credly.com/badges/62ff63c4-17d0-4176-bf73-2a9c74a98424/public_url">
+        <img src="https://images.credly.com/size/340x340/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png"
+             width="100"
+             alt="AWS Certified Cloud Practitioner" />
+      </a>
+    </td>
+    <td align="center" width="120">
+      <a href="https://www.credly.com/badges/91f39eb8-2b82-4072-9f3e-38debc6bcc59/public_url">
+        <img src="https://images.credly.com/size/340x340/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png"
+             width="100"
+             alt="AWS Certified AI Practitioner" />
+      </a>
+    </td>
+    <td align="center" width="120">
+      <a href="https://www.credly.com/badges/19561516-9309-4fd0-8168-0f5e17706c9e/public_url">
+        <img src="https://images.credly.com/size/340x340/images/727c2754-d727-4e27-a1aa-3de2425ce239/blob"
+             width="100"
+             alt="AWS Academy Machine Learning Foundations" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
