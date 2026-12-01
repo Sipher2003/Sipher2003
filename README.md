@@ -66,10 +66,9 @@
 
 | Project | Description |
 |---|---|
+| **Sift — AI Resume Search** | In-progress RAG application that retrieves and ranks resumes against job descriptions using Amazon Bedrock, PostgreSQL + pgvector, FastAPI, and React |
 | **GitHub Trending Streaming Pipeline** | Real-time ingestion pipeline using Kafka + AWS EC2; Python producer/consumer, S3 data lake, Glue for schema discovery, Athena for SQL querying |
-| **SkillSync — AI Resume Analyzer** | Llama + LangChain powered app that scores resumes against job descriptions and flags missing skills; Flask REST API + React frontend, PyMuPDF/python-docx parsing |
 | **Beyond-The-Pitch** | Football player market-value predictor using Random Forest Regression (97.64% train / 82.44 test); Flask API + Streamlit dashboard + Flutter mobile app |
-
 ---
 
 ### GitHub Stats
