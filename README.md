@@ -68,7 +68,7 @@
 |---|---|
 | **Sift — AI Resume Search** | In-progress RAG application that retrieves and ranks resumes against job descriptions using Amazon Bedrock, PostgreSQL + pgvector, FastAPI, and React |
 | **GitHub Trending Streaming Pipeline** | Real-time ingestion pipeline using Kafka + AWS EC2; Python producer/consumer, S3 data lake, Glue for schema discovery, Athena for SQL querying |
-| **Beyond-The-Pitch** | Football player market-value predictor using Random Forest Regression (97.64% train / 82.44 test); Flask API + Streamlit dashboard + Flutter mobile app |
+| **Beyond-The-Pitch** | Football player market-value predictor using Random Forest Regression ; Flask API + Streamlit dashboard + Flutter mobile app |
 ---
 
 ### GitHub Stats
